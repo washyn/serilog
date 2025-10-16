@@ -28,3 +28,5 @@ namespace Harness
         }
     }
 }
+// change message template and add validate output...
+// si todo el log se hace dump a un archivo usarlo como sink por defecto
